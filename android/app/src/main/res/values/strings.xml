@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RiRoCal</string>
+    <color name="colorPrimary">#1a1a1a</color>
+    <color name="backgroundColor">#f5f5f5</color>
+</resources>
